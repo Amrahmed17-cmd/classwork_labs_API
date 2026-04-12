@@ -12,7 +12,7 @@ class AppButtonStyles {
     elevation: 0,
     minimumSize: const Size(double.infinity, 56),
   );
-
+  // -----------------------------------------------------------------
   static final ButtonStyle lavenderSignupButton = ElevatedButton.styleFrom(
     backgroundColor: AppColors.primaryPurple,
     shape: RoundedRectangleBorder(

@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
+import '/presentation/auth/purple_signup_screen.dart';
 import '/core/resources/app_colors.dart';
 import '/core/resources/app_text_styles.dart';
-import '/presentation/auth/lavender_signup_screen.dart';
 
 class OnboardingApp extends StatelessWidget{
   const OnboardingApp({super.key});
@@ -10,7 +10,7 @@ class OnboardingApp extends StatelessWidget{
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      home: const LavenderSignupScreen(),
+      home: const PurpleSignupScreen(),
       theme: ThemeData(
         scaffoldBackgroundColor: AppColors.whiteColor,
         fontFamily: AppTextStyles.fontFamily

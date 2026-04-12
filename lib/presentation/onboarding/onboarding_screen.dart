@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import '/core/constants/app_ui_constants.dart';
 import '/presentation/onboarding/widgets/onboarding_page.dart';
 import '/presentation/onboarding/widgets/page_header.dart';
 
